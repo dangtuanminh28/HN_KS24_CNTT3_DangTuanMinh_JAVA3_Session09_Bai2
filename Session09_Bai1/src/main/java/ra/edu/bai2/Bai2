@@ -1,0 +1,3 @@
+Vì Spring thực hiện quét tìm Cookie trên trình duyệt trước khi nhảy vào thân hàm.
+Nếu không tìm thấy, nó sẽ ném ngay Lỗi 400.
+Nên chương trình bị chặn đứng ngay từ điều kiện, nên đoạn code logic if bên trong hàm không thể chạy được.
